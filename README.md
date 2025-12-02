@@ -2,7 +2,7 @@
 
 Lumina Reader 发布，更新，通知，反馈；\
 [国内加速访问 CodeBerg](https://codeberg.org/fhzmsoft/LuminaReaderPage)\
-[国内加速访问 Gitee](https://gitee.com/liliysoft/LuminaReaderPage)\
+[国内加速访问 Gitee](https://gitee.com/liliysoft/lumina-reader-page)\
 注: Gitee只发布更新日志与内容公告; 应用程序仅发布在Github与CodeBerg;
 
 
